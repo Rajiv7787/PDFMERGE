@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PDF Merge Pro</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<script src="https://unpkg.com/pdf-lib"></script>
+<script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-file-pdf"></i> PDF Merge Pro</div>
+</header>
+
+<section class="hero">
+  <h1>Merge PDF Files Instantly</h1>
+  <p>Premium SaaS-style PDF merger built with HTML, CSS & JavaScript.</p>
+</section>
+
+<section class="tool-section">
+  <div class="tool-card">
+    <div id="dropArea">
+      <i class="fa-solid fa-cloud-arrow-up"></i>
+      <h2>Drag & Drop PDFs Here</h2>
+      <p>or click to upload</p>
+      <input type="file" id="fileInput" multiple accept=".pdf">
+    </div>
+
+    <div id="fileList"></div>
+
+    <button id="mergeBtn">
+      <i class="fa-solid fa-layer-group"></i>
+      Merge PDFs
+    </button>
+  </div>
+</section>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
